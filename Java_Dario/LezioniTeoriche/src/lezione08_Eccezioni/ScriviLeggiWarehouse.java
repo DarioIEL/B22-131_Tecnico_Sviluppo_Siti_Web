@@ -64,6 +64,7 @@ public class ScriviLeggiWarehouse {
 		return true;
 	}
 	
+	//Questo lo trasforma in Prodotto prodotti
 	static List<Prodotto> readProducts() {
 		List<Prodotto> prodotti = new ArrayList<>();
 		
