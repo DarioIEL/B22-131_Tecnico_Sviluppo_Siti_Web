@@ -18,6 +18,4 @@ public interface Calcolabile {
 	double calcolaPerimetro(double lati);
 	double calcolaPerimetro();
 	//ATT: molta attenzione nello sviluppare i metodi 
-
-	String presentaMisurazioni();
 }

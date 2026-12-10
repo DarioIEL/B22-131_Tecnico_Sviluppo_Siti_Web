@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Scanner;
 
 import model.Canzone;
+import model.Genere;
 import model.Playlist;
 
 public class PlayListCtrl {
@@ -25,10 +26,7 @@ public class PlayListCtrl {
 	
 	public void caricaCanzoniAMano() {
 		Canzone raccolta[] = {
-			new Canzone("Maledetta Primavera", 200, "Loretta Goggi"),
-			new Canzone("Di chi ti ricordi per sorridere", 250, "Fabri Fibra"),
-			new Canzone("Il cielo è sempre più blu", 350, "Rino Gaetano"),
-			new Canzone("Dolcevita", 300)
+			new Canzone("Titolo Prova", "Artista di Prova", 180, Genere.CLASSICA)
 		};
 		
 		for(Canzone canzone: raccolta) {
@@ -39,31 +37,29 @@ public class PlayListCtrl {
 	}
 	
 	//Carico le canzoni dal file presente in progetto. Uso lo scanner
-	public void caricaCanzoniDaFile(String percorso) {
-		File mioFileCanzoni = new File(percorso);
-		
-		try {
-			Scanner scan = new Scanner(mioFileCanzoni);
-			while(scan.hasNextLine()) {
-				String riga = scan.nextLine();
-				String[] separate = riga.split(","); //il metodo split taglia ogni volta che incontro un pattern. In questo caso taglia ogni volta che incontra la ,
-				
-				String cantante = separate[0];
-				String titolo = separate[1];
-				int durata = Integer.parseInt(separate[2].trim());
-				
-				Canzone canzone = new Canzone(titolo, durata, cantante);
-				
-				this.playlist.addSong(canzone);
-			}
-			
-		} catch (FileNotFoundException e) {
-			
-			e.printStackTrace();
-		}
-		
-		
-	}
+//	public void caricaCanzoniDaFile(String percorso) {
+//		File mioFileCanzoni = new File(percorso);
+//		
+//		try {
+//			Scanner scan = new Scanner(mioFileCanzoni);
+//			while(scan.hasNextLine()) {
+//				String riga = scan.nextLine();
+//				String[] separate = riga.split(","); //il metodo split taglia ogni volta che incontro un pattern. In questo caso taglia ogni volta che incontra la ,
+//				
+//				String cantante = separate[0];
+//				String titolo = separate[1];
+//				int durata = Integer.parseInt(separate[2].trim());
+//				
+//				Canzone canzone = new Canzone(titolo, durata, cantante);
+//				
+//				this.playlist.addSong(canzone);
+//			}
+//			
+//		} catch (FileNotFoundException e) {
+//			
+//			e.printStackTrace();
+//		}
+//	}
 	
 	
 	public List<Canzone> cerca(String parola){

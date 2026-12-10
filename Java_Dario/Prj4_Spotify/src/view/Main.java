@@ -13,12 +13,12 @@ public class Main {
 		
 		System.out.println(playlistCtrlITA.stampaInfo());
 		
-		System.out.println("=== Carico in Playlist da File ===");
-		PlayListCtrl playListCtrlFile = new PlayListCtrl("Canzoni Varie da File");
-		playListCtrlFile.caricaCanzoniDaFile("./canzoni.csv");
-		System.out.println(playListCtrlFile.stampaInfo());
+//		System.out.println("=== Carico in Playlist da File ===");
+//		PlayListCtrl playListCtrlFile = new PlayListCtrl("Canzoni Varie da File");
+//		playListCtrlFile.caricaCanzoniDaFile("./canzoni.csv");
+//		System.out.println(playListCtrlFile.stampaInfo());
 		
-		System.out.println("___ Cerco una canzone ___");
-		playListCtrlFile.cerca("Love").forEach(c -> System.out.println(c));
+//		System.out.println("___ Cerco una canzone ___");
+//		playListCtrlFile.cerca("Love").forEach(c -> System.out.println(c));
 	}
 }

@@ -21,12 +21,7 @@ public class Cerchio implements Calcolabile, Presentabile{
 		return perimetro;
 	}
 
-	@Override
-	public String presentaMisurazioni() {
-		String misure = "Il perimetro vale: " + calcolaPerimetro() + " - L'area vale: " + calcolaArea();
-		return misure;
-	}
-
+	
 	@Override
 	public double calcolaPerimetro(double lati) {
 		// TODO Auto-generated method stub
@@ -39,8 +34,7 @@ public class Cerchio implements Calcolabile, Presentabile{
 		return presentazione;
 	}
 
-	
-	
+
 	
 	
 }
